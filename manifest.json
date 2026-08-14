@@ -1,0 +1,10 @@
+{
+  "id": "task-assistant",
+  "name": "Task Assistant",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Local-first task dashboard and time-block planner.",
+  "author": "Task Assistant",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
